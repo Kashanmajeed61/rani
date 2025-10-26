@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Day Rani! 💖</title>
+    <style>
+        body { background-color: #f7f0f8; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; overflow: hidden; }
+        .card { text-align: center; font-family: 'Comic Sans MS', cursive; }
+        .name { font-size: 5em; color: #ff69b4; text-shadow: 2px 2px #fff; animation: sparkle 2s infinite alternate; }
+        .message { font-size: 2em; color: #8a2be2; margin-top: 20px; animation: float 3s infinite alternate; }
+        .butterfly { font-size: 3em; position: absolute; top: 10%; left: 5%; color: #ffd700; animation: fly 5s infinite; }
+
+        @keyframes sparkle {
+            from { transform: scale(1); opacity: 0.7; }
+            to { transform: scale(1.1); opacity: 1; }
+        }
+        @keyframes float {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(-15px); }
+        }
+        @keyframes fly {
+            0% { top: 10%; left: 5%; }
+            50% { top: 80%; left: 90%; }
+            100% { top: 10%; left: 5%; }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="name">RANI CHURAIL!</div>
+        <div class="message">😊 Happy Day to the Best Friend Ever! 🎉</div>
+    </div>
+    <div class="butterfly">🦋</div>
+    <div class="butterfly" style="top: 70%; left: 80%; animation-delay: 2.5s; color: #4682b4;">🦋</div>
+</body>
+</html>
